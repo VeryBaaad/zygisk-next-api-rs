@@ -1,6 +1,4 @@
 #![warn(clippy::std_instead_of_core)]
-#![no_std]
-extern crate std;
 
 use api::ZygiskNextApi;
 
